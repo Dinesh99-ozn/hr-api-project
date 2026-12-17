@@ -26,7 +26,7 @@ A FastAPI web application for managing HR background checks at **Regent College 
 | Templates | Jinja2 |
 | Database | SQLAlchemy (SQLite by default; see `app/database.py`) |
 | Auth | bcrypt password hashing, session cookies |
-| Deployment files | `Dockerfile`, `render.yaml`, `Procfile` |
+| Deployment | Run locally with Uvicorn (no Dockerfile/Render/Procfile in this repo yet) |
 
 ## Getting Started
 
